@@ -22,6 +22,7 @@ def create_contrato(data: dict)-> dict:
 
     try:
         contrato = Contratos(
+            cliente_id=data.get("cliente"),
             numero_contrato=data.get("numero_contrato"),
             descricao=data.get("descricao", ""),
             data_inicio=data.get("data_inicio"),
@@ -33,7 +34,7 @@ def create_contrato(data: dict)-> dict:
             lei=data.get('lei'),
             ordem_servico=data.get("ordem_servico"),
             ta_vigente_inicio=data.get("ta_vigente_inicio"),
-            ta_vigente_fim=data.get("ta_vigente_fim"),
+            ta_vigente_termino=data.get("ta_vigente_fim"),
             assinado=data.get("assinado"),
             valor_mensal=data.get("valor_mensal"),
             valor_anual=data.get("valor_anual"),
@@ -44,7 +45,7 @@ def create_contrato(data: dict)-> dict:
 
         database.add(contrato)
         database.commit()
-        database.refresh()
+        database.refresh(contrato)
 
         return {'contrato_id': str(contrato.contrato_id)}
 

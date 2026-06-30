@@ -16,10 +16,8 @@ def create_contrato() -> dict:
     data = request.get_json()
     if data is None:
         return jsonify({"error": "No data provided"}), 400
-    elif data is not dict:
-        return jsonify({"error": "Data must be a dictionary"}), 400
-    elif not all(key in data for key in ["numeroContrato", "clienteId", "lei", "valorMensal", "valorAnual",
-                                          "cctVigente", "numeroApolice", "vinculoApolice"]):
+    elif not all(key in data for key in ["numero_contrato", "cliente", "lei", "valor_mensal", "valor_anual",
+                                          "cct_vigente", "ordem_servico", "apolice_seguro_garantia_numero"]):
         return jsonify({"error": "Missing required fields"}), 400
     else:
         try:

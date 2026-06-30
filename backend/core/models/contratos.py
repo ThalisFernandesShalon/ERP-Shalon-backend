@@ -8,7 +8,7 @@ class Contratos(Base):
     __tablename__="contratos"
 
     contrato_id      = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
-    cliente_id    = Column(UUID(as_uuid=True), foreign_key="clientes.cliente_id", default=uuid.uuid4)
+    cliente_id    = Column(UUID(as_uuid=True), foreign_key="clientes.cliente_id")
     numero_contrato  = Column(Text, nullable=True)
     descricao      = Column(Text, nullable=True)
     data_inicio    = Column(Date(), nullable=True)
@@ -21,7 +21,7 @@ class Contratos(Base):
     lei             = Column(Text, nullable=True)
     ordem_servico    = Column(String(50), nullable=True)
     ta_vigente_inicio = Column(Date(), nullable=True)
-    ta_vigente_fim   = Column(Date(), nullable=True)
+    ta_vigente_termino   = Column(Date(), nullable=True)
     assinado    = Column(Boolean, default=False, nullable=False)
     valor_mensal = Column(Numeric(15,2), nullable=True)
     valor_anual = Column(Numeric(15,2), nullable=True)
