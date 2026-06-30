@@ -1,8 +1,8 @@
 import time
-import logging
 from flask import request, g, jsonify
+from core.logger import get_logger
 
-logger = logging.getLogger("erp.request")
+logger = get_logger("erp.request")
 
 def register_middlewares(app):
 

@@ -16,6 +16,8 @@ from core.models.contas import Conta
 
 
 
+
+
 def create_user(username: str, tipo_user: int, conta_id: str) -> dict:
     """
     Function used to create a new User in the database.
@@ -64,7 +66,7 @@ def get_user_by_email(email: str) -> dict:
         database.close()
     
 
-def get_user_by_login(login: str) -> dict:
+def get_user_by_login(email: str) -> dict:
     """
     Function used to get a user by login, this function is used to validate user credentials during login.
     @param login: str
@@ -72,11 +74,26 @@ def get_user_by_login(login: str) -> dict:
     """
     database = SessionLocal()
     try:
-        conta = database.query(Conta).filter(Conta.login == login).first()
+        conta = database.query(Conta).filter(Conta.email == email).first()
         if conta:
-            return {"conta_id": str(conta.conta_id), "password": conta.password}
+            role = ""
+            user = database.query(Users).filter(Users.conta_id == conta.conta_id).first()
+            if user:
+                if user.tipo_id == 1:
+                    role = 'admin'
+                elif user.tipo_id == 2:
+                    role = "gerencia"
+                elif user.tipo_id == 3:
+                    role = "usuario"
+                else:
+                    role = "guest"
+
+
+                return {"conta_id": str(conta.conta_id), "password": conta.password, "role": role}
+            else:
+                return {"error": "User not found."}
         else:
-            return {"error": "User not found."}
+            return {"error": "Account not found."}
     except Exception as e:
         print(f"Error fetching user by login: {e}")
         return {"error": str(e)}
@@ -84,18 +101,19 @@ def get_user_by_login(login: str) -> dict:
         database.close()
 
 
-def create_conta(login: str, email_recup: str, password: str, role: int) -> dict:
+def create_conta(login: str, email: str, password: str, role: int, recovery_email: str) -> dict:
     """
     Function used to create a new Account in the database.
     @param login: str
-    @param email_recup: str
+    @param recovery_email: str
+    @param email: str
     @param password: str
     @param role: int
     @return dict with account data
     """
     database = SessionLocal()
 
-    salt = os.getenv("DATABSE_SALT")
+    salt = os.getenv("DATABASE_SALT")
     if not salt:
         return {"error": "Database salt not configured."}
 
@@ -114,7 +132,8 @@ def create_conta(login: str, email_recup: str, password: str, role: int) -> dict
 
             conta = Conta(
                 login=login,
-                email_recup=email_recup,
+                email_recup=recovery_email,
+                email=email,
                 password=hashed_password_str
             )
 

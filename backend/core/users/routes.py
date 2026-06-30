@@ -24,19 +24,20 @@ def register_user() -> dict:
 
     if not data:
         return jsonify({"error": "No data provided"}), 400
-    elif not all(key in data for key in ("login", "password", "email_recup", "role")):
+    elif not all(key in data for key in ("name", "password", "recoveryEmail")):
         return jsonify({"error": "Missing required fields"}), 400
     else:
-        login = data["login"]
-        email = data["email_recup"]
+        login = data["name"]
+        email = data["email"]
+        recovery_email = data["recoveryEmail"]
         password = data["password"]
-        role = data["role"]
+        role = 1 # Default role
 
         if role not in range(0,5):
             return jsonify({"error": "Invalid role"}), 400
 
         try:
-            result = user_repository.create_conta(login, email, password, role)
+            result = user_repository.create_conta(login, email, password, role, recovery_email)
             if "error" in result:
                 return jsonify(result), 400
             return jsonify({"message": "User and account created successfully"}), 201
@@ -72,9 +73,11 @@ def login_user():
 
         result = user_service.login_user(email, password)
 
+        if "error" in result:
+            return jsonify(result), 400
+        else:
+            return jsonify({"token": result["token"]}), 200 
 
-
-    return {}
 
 
 @bp.post('/logout')

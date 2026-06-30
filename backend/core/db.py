@@ -15,6 +15,7 @@ DBNAME = os.getenv('DATABASE')
 HOST = os.getenv('HOST_DB')
 
 DATABASE_URL = os.getenv('DATABASE_URL')
+
 if not DATABASE_URL:
     DATABASE_URL = (
         f"postgresql+psycopg2://{USER}:{PASSWORD}@{HOST}:{PORT}/{DBNAME}"

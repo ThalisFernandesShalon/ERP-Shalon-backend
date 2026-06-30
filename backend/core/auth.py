@@ -1,6 +1,6 @@
 import jwt
 import functools
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone, UTC
 from flask import request, jsonify, g
 from core.config import Config
 
@@ -8,12 +8,19 @@ def generate_token(user_id: int, role: str) -> str:
     payload = {
         "sub": user_id,
         "role": role,
+        "iat": datetime.now(timezone.utc),
         "exp": datetime.now(timezone.utc) + timedelta(
-                   minutes=Config.JWT_EXPIRATION_MINUTES)
+                   hours=6)
     }
     return jwt.encode(payload, Config.JWT_SECRET_KEY, algorithm="HS256")
 
 def decode_token(token: str) -> dict:
+    """
+        Function to decode and validate a JWT token.
+        @param token: str
+        @return dict with token payload
+    """
+    
     return jwt.decode(token, Config.JWT_SECRET_KEY, algorithms=["HS256"])
 
 def require_auth(*allowed_roles):
