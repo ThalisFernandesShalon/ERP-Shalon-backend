@@ -20,7 +20,7 @@ class Clientes(Base):
     # Fiscal / comercial
     pessoa_fisica         = Column(Boolean, default=False, nullable=False)
     bloquear_faturamento  = Column(Boolean, default=False, nullable=False)
-    optante_simples       = Column(Boolean, default=False, nullable=False)
+    optante_simples_nacional = Column(Boolean, default=False, nullable=False)
     exterior              = Column(Boolean, default=False, nullable=False)
     enviar_anexos         = Column(Boolean, default=False, nullable=False)
     inscricao_estadual    = Column(Text, nullable=True)
@@ -28,7 +28,7 @@ class Clientes(Base):
 
     # Integração externa
     codigo_cliente_omie   = Column(Text, nullable=True)
-    codigo_cliente_int    = Column(Text, nullable=True)
+    codigo_cliente_integracao    = Column(Text, nullable=True)
 
     # Endereço / localização
     ambito    = Column(VARCHAR(30), nullable=True)

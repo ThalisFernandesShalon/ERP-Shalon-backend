@@ -237,3 +237,94 @@
 2026-06-30 20:05:44 - werkzeug - INFO - 127.0.0.1 - - [30/Jun/2026 20:05:44] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
 2026-06-30 20:05:55 - erp.request - INFO - POST /api/v1/contratos/contrato 201 10326.32ms user=anonymous
 2026-06-30 20:05:55 - werkzeug - INFO - 127.0.0.1 - - [30/Jun/2026 20:05:55] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 08:37:58 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 08:37:58 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 09:34:57 - erp.request - INFO - GET /api/v1/clientes/ 200 0.89ms user=anonymous
+2026-07-01 09:34:57 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 09:34:57] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 09:35:55 - erp.request - INFO - GET /api/v1/clientes/ 200 0.79ms user=anonymous
+2026-07-01 09:35:55 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 09:35:55] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 09:36:02 - erp.request - INFO - GET /api/v1/clientes/ 200 0.6ms user=anonymous
+2026-07-01 09:36:02 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 09:36:02] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 09:36:21 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 09:36:21 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 09:36:33 - erp.request - INFO - GET /api/v1/clientes/ 500 0.9ms user=anonymous
+2026-07-01 09:36:33 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 09:36:33] "[35m[1mGET /api/v1/clientes/ HTTP/1.1[0m" 500 -
+2026-07-01 09:36:57 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 09:36:57 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 09:37:01 - erp.request - INFO - GET /api/v1/clientes/ 500 1.09ms user=anonymous
+2026-07-01 09:37:01 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 09:37:01] "[35m[1mGET /api/v1/clientes/ HTTP/1.1[0m" 500 -
+2026-07-01 09:37:30 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 09:37:30 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 09:45:25 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 09:45:25 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 09:46:02 - erp.request - INFO - GET /api/v1/clientes/ 404 16408.39ms user=anonymous
+2026-07-01 09:46:02 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 09:46:02] "[33mGET /api/v1/clientes/ HTTP/1.1[0m" 404 -
+2026-07-01 09:48:02 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 09:48:02 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 10:00:51 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 10:00:51 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 10:03:17 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 10:03:17 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 10:04:27 - erp.request - INFO - GET /api/v1/clientes/ 200 65971.95ms user=anonymous
+2026-07-01 10:04:27 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:04:27] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:04:46 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 10:04:46 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 10:04:55 - erp.request - INFO - GET /api/v1/clientes/ 200 2874.84ms user=anonymous
+2026-07-01 10:04:55 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:04:55] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:12:36 - erp.request - INFO - OPTIONS /api/v1/users/login 200 0.58ms user=anonymous
+2026-07-01 10:12:36 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:12:36] "OPTIONS /api/v1/users/login HTTP/1.1" 200 -
+2026-07-01 10:12:37 - erp.request - INFO - POST /api/v1/users/login 200 1006.97ms user=anonymous
+2026-07-01 10:12:37 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:12:37] "POST /api/v1/users/login HTTP/1.1" 200 -
+2026-07-01 10:12:40 - erp.request - INFO - GET /api/v1/clientes/ 200 764.86ms user=anonymous
+2026-07-01 10:12:40 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:12:40] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:12:41 - erp.request - INFO - GET /api/v1/clientes/ 200 563.51ms user=anonymous
+2026-07-01 10:12:41 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:12:41] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:15:03 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.19ms user=anonymous
+2026-07-01 10:15:03 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:15:03] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-01 10:15:04 - erp.request - INFO - POST /api/v1/contratos/contrato 201 1337.8ms user=anonymous
+2026-07-01 10:15:04 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:15:04] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 10:24:31 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.19ms user=anonymous
+2026-07-01 10:24:31 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:24:31] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-01 10:24:36 - erp.request - INFO - POST /api/v1/contratos/contrato 201 5075.08ms user=anonymous
+2026-07-01 10:24:36 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:24:36] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 10:32:03 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.64ms user=anonymous
+2026-07-01 10:32:03 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:32:03] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-01 10:33:15 - erp.request - INFO - POST /api/v1/contratos/contrato 201 71555.0ms user=anonymous
+2026-07-01 10:33:15 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:33:15] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 10:33:20 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.22ms user=anonymous
+2026-07-01 10:33:20 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:33:20] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-01 10:33:28 - erp.request - INFO - POST /api/v1/contratos/contrato 201 7946.8ms user=anonymous
+2026-07-01 10:33:28 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:33:28] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 10:35:52 - erp.request - INFO - GET /api/v1/clientes/ 200 2338.02ms user=anonymous
+2026-07-01 10:35:52 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:35:52] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:35:54 - erp.request - INFO - GET /api/v1/clientes/ 200 1375.4ms user=anonymous
+2026-07-01 10:35:54 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:35:54] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:36:10 - erp.request - INFO - GET /api/v1/clientes/ 200 1029.58ms user=anonymous
+2026-07-01 10:36:10 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:36:10] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:40:19 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.2ms user=anonymous
+2026-07-01 10:40:19 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:40:19] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-01 10:40:26 - erp.request - INFO - POST /api/v1/contratos/contrato 201 6442.82ms user=anonymous
+2026-07-01 10:40:26 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:40:26] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 10:41:57 - erp.request - INFO - GET /api/v1/clientes/ 200 880.78ms user=anonymous
+2026-07-01 10:41:57 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:41:57] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:42:10 - erp.request - INFO - GET /api/v1/clientes/ 200 700.82ms user=anonymous
+2026-07-01 10:42:10 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:42:10] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:42:10 - erp.request - INFO - GET /api/v1/clientes/ 200 749.95ms user=anonymous
+2026-07-01 10:42:10 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:42:10] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:42:25 - erp.request - INFO - GET /api/v1/clientes/ 200 988.4ms user=anonymous
+2026-07-01 10:42:25 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:42:25] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:42:56 - erp.request - INFO - GET /api/v1/clientes/ 200 724.85ms user=anonymous
+2026-07-01 10:42:56 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:42:56] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 10:50:40 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.33ms user=anonymous
+2026-07-01 10:50:40 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:50:40] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-01 10:50:41 - erp.request - INFO - POST /api/v1/contratos/contrato 201 1032.99ms user=anonymous
+2026-07-01 10:50:41 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:50:41] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -

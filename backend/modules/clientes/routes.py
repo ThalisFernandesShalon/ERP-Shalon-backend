@@ -24,11 +24,22 @@ def get_Clients_request(limit: str | int='max')-> dict:
     # resi
     #
     #
-    #
+    #P
     ##
-    
 
-    return {}
+    try:
+        clientes = client_service.get_clients()
+
+        if clientes:
+            
+            return jsonify(clientes), 200
+        else:  
+            return jsonify({"message": "No clients found"}), 404
+        
+    
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
 
 
 @bp.get('/clientes/cnpj/<int:cnpj>')
