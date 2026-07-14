@@ -14,6 +14,7 @@ configure_logging()
 from modules.clientes.routes import bp as clientes_bp
 from core.users.routes import bp as users_bp
 from modules.contratos.routes import bp as contratos_bp
+from modules.trello.routes import bp as trello_bp
 # from modules.contratos.routes import bp as contratos_bp
 
 #===
@@ -38,6 +39,7 @@ def create_app():
     app.register_blueprint(clientes_bp, url_prefix="/api/v1/clientes")
     app.register_blueprint(users_bp, url_prefix="/api/v1/users")
     app.register_blueprint(contratos_bp, url_prefix="/api/v1/contratos")
+    app.register_blueprint(trello_bp, url_prefix="/api/v1/trello")
     # Teardown da sessão do banco
     @app.teardown_appcontext
     def shutdown_session(exception=None):

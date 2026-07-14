@@ -18,6 +18,14 @@ class Config:
     DEBUG = os.getenv("DEBUG", "false").lower() == "true"
     ENV = os.getenv("ENV", "production")
 
+    # Trello
+    TRELLO_API_KEY = os.getenv("TRELLO_API_KEY")
+    TRELLO_TOKEN = os.getenv("TRELLO_TOKEN")
+    TRELLO_BOARD_ID = os.getenv("TRELLO_BOARD_ID")
+
+    # Excel
+    EXCEL_FILE_PATH = os.getenv("EXCEL_FILE_PATH", "trello_cards.xlsx")
+
     @staticmethod
     def validate():
         required = ["JWT_SECRET_KEY"]

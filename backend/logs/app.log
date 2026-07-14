@@ -328,3 +328,600 @@
 2026-07-01 10:50:40 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:50:40] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
 2026-07-01 10:50:41 - erp.request - INFO - POST /api/v1/contratos/contrato 201 1032.99ms user=anonymous
 2026-07-01 10:50:41 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 10:50:41] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 12:14:15 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.17ms user=anonymous
+2026-07-01 12:14:15 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 12:14:15] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-01 12:29:43 - erp.request - INFO - POST /api/v1/contratos/contrato 201 928292.6ms user=anonymous
+2026-07-01 12:29:43 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 12:29:43] "[35m[1mPOST /api/v1/contratos/contrato HTTP/1.1[0m" 201 -
+2026-07-01 13:38:19 - erp.request - INFO - OPTIONS /api/v1/users/login 200 0.18ms user=anonymous
+2026-07-01 13:38:19 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 13:38:19] "OPTIONS /api/v1/users/login HTTP/1.1" 200 -
+2026-07-01 13:38:20 - sqlalchemy.pool.impl.QueuePool - ERROR - Exception during reset or similar
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 986, in _finalize_fairy
+    fairy._reset(
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 1441, in _reset
+    pool._dialect.do_rollback(self)
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 712, in do_rollback
+    dbapi_connection.rollback()
+psycopg2.OperationalError: SSL SYSCALL error: EOF detected
+
+2026-07-01 13:38:20 - sqlalchemy.pool.impl.QueuePool - ERROR - Exception during reset or similar
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 986, in _finalize_fairy
+    fairy._reset(
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 1441, in _reset
+    pool._dialect.do_rollback(self)
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 712, in do_rollback
+    dbapi_connection.rollback()
+psycopg2.OperationalError: SSL SYSCALL error: EOF detected
+
+2026-07-01 13:40:09 - erp.request - INFO - OPTIONS /api/v1/users/login 200 0.25ms user=anonymous
+2026-07-01 13:40:09 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 13:40:09] "OPTIONS /api/v1/users/login HTTP/1.1" 200 -
+2026-07-01 13:40:11 - erp.request - INFO - POST /api/v1/users/login 200 2067.47ms user=anonymous
+2026-07-01 13:40:11 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 13:40:11] "POST /api/v1/users/login HTTP/1.1" 200 -
+2026-07-01 13:55:13 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 13:55:13 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-01 13:56:53 - erp.request - INFO - GET /api/v1/clientes/ 200 3934.42ms user=anonymous
+2026-07-01 13:56:53 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 13:56:53] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 13:56:53 - erp.request - INFO - GET /api/v1/clientes/ 200 730.73ms user=anonymous
+2026-07-01 13:56:53 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 13:56:53] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:22:56 - erp.request - INFO - GET /api/v1/clientes/ 200 946265.85ms user=anonymous
+2026-07-01 14:22:56 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:22:56] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:44:23 - erp.request - INFO - GET /api/v1/clientes/ 200 1887.3ms user=anonymous
+2026-07-01 14:44:23 - erp.request - INFO - GET /api/v1/clientes/ 200 1890.17ms user=anonymous
+2026-07-01 14:44:23 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:44:23] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:44:23 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:44:23] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:47:08 - erp.request - INFO - GET /api/v1/clientes/ 200 1579.09ms user=anonymous
+2026-07-01 14:47:08 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:47:08] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:47:45 - erp.request - INFO - GET /api/v1/clientes/ 200 938.67ms user=anonymous
+2026-07-01 14:47:45 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:47:45] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:50:45 - erp.request - INFO - GET /api/v1/clientes/ 200 867.52ms user=anonymous
+2026-07-01 14:50:45 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:50:45] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:50:46 - erp.request - INFO - GET /api/v1/clientes/ 200 986.72ms user=anonymous
+2026-07-01 14:50:46 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:50:46] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:54:56 - erp.request - INFO - GET /api/v1/clientes/ 200 984.99ms user=anonymous
+2026-07-01 14:54:56 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:54:56] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:56:14 - erp.request - INFO - GET /api/v1/clientes/ 200 862.06ms user=anonymous
+2026-07-01 14:56:14 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:56:14] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:56:14 - erp.request - INFO - GET /api/v1/clientes/ 200 892.41ms user=anonymous
+2026-07-01 14:56:14 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:56:14] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:56:26 - erp.request - INFO - GET /api/v1/clientes/ 200 841.28ms user=anonymous
+2026-07-01 14:56:26 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:56:26] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:56:27 - erp.request - INFO - GET /api/v1/clientes/ 200 870.04ms user=anonymous
+2026-07-01 14:56:27 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:56:27] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:56:31 - erp.request - INFO - GET /api/v1/clientes/ 200 895.46ms user=anonymous
+2026-07-01 14:56:31 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:56:31] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:56:31 - erp.request - INFO - GET /api/v1/clientes/ 200 912.82ms user=anonymous
+2026-07-01 14:56:31 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:56:31] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:57:18 - erp.request - INFO - GET /api/v1/clientes/ 200 916.08ms user=anonymous
+2026-07-01 14:57:18 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:57:18] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:57:24 - erp.request - INFO - GET /api/v1/clientes/ 200 954.25ms user=anonymous
+2026-07-01 14:57:24 - erp.request - INFO - GET /api/v1/clientes/ 200 953.59ms user=anonymous
+2026-07-01 14:57:24 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:57:24] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:57:24 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:57:24] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:58:22 - erp.request - INFO - GET /api/v1/clientes/ 200 831.99ms user=anonymous
+2026-07-01 14:58:22 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:58:22] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:58:45 - erp.request - INFO - GET /api/v1/clientes/ 200 949.38ms user=anonymous
+2026-07-01 14:58:45 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:58:45] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:59:12 - erp.request - INFO - GET /api/v1/clientes/ 200 1010.04ms user=anonymous
+2026-07-01 14:59:12 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:59:12] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 14:59:33 - erp.request - INFO - GET /api/v1/clientes/ 200 977.23ms user=anonymous
+2026-07-01 14:59:33 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 14:59:33] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:00:40 - erp.request - INFO - GET /api/v1/clientes/ 200 1024195.22ms user=anonymous
+2026-07-01 15:00:40 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:00:40] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:01:43 - erp.request - INFO - GET /api/v1/clientes/ 200 1989.93ms user=anonymous
+2026-07-01 15:01:43 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:01:43] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:04:58 - erp.request - INFO - GET /api/v1/clientes/ 200 1904.38ms user=anonymous
+2026-07-01 15:04:58 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:04:58] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:05:02 - erp.request - INFO - GET /api/v1/clientes/ 200 826.96ms user=anonymous
+2026-07-01 15:05:02 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:05:02] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:05:39 - erp.request - INFO - GET /api/v1/clientes/ 200 825.27ms user=anonymous
+2026-07-01 15:05:39 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:05:39] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:06:19 - erp.request - INFO - GET /api/v1/clientes/ 200 849.81ms user=anonymous
+2026-07-01 15:06:19 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:06:19] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:06:28 - erp.request - INFO - GET /api/v1/clientes/ 200 870.38ms user=anonymous
+2026-07-01 15:06:28 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:06:28] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:07:04 - erp.request - INFO - GET /api/v1/clientes/ 200 952.0ms user=anonymous
+2026-07-01 15:07:04 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:07:04] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:07:59 - erp.request - INFO - GET /api/v1/clientes/ 200 838.58ms user=anonymous
+2026-07-01 15:07:59 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:07:59] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:13:24 - erp.request - INFO - GET /api/v1/clientes/ 200 819.72ms user=anonymous
+2026-07-01 15:13:24 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:13:24] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:13:30 - erp.request - INFO - GET /api/v1/clientes/ 200 882.06ms user=anonymous
+2026-07-01 15:13:30 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:13:30] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:14:14 - erp.request - INFO - GET /api/v1/clientes/ 200 822.22ms user=anonymous
+2026-07-01 15:14:14 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:14:14] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:14:17 - erp.request - INFO - GET /api/v1/clientes/ 200 850.97ms user=anonymous
+2026-07-01 15:14:17 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:14:17] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:14:28 - erp.request - INFO - GET /api/v1/clientes/ 200 849.9ms user=anonymous
+2026-07-01 15:14:28 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:14:28] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:43:00 - erp.request - INFO - GET /api/v1/clientes/ 200 934535.78ms user=anonymous
+2026-07-01 15:43:00 - erp.request - INFO - GET /api/v1/clientes/ 200 934539.32ms user=anonymous
+2026-07-01 15:43:00 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:43:00] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:43:00 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:43:00] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:45:11 - erp.request - INFO - GET /api/v1/clientes/ 200 938208.48ms user=anonymous
+2026-07-01 15:45:11 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:45:11] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 15:45:12 - erp.request - INFO - GET /api/v1/clientes/ 200 878.78ms user=anonymous
+2026-07-01 15:45:12 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 15:45:12] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-01 16:54:12 - erp.request - INFO - OPTIONS /api/v1/contratos/contrato 200 0.54ms user=anonymous
+2026-07-01 16:54:12 - werkzeug - INFO - 127.0.0.1 - - [01/Jul/2026 16:54:12] "OPTIONS /api/v1/contratos/contrato HTTP/1.1" 200 -
+2026-07-02 15:49:38 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-02 15:49:38 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-02 15:52:35 - erp.request - INFO - OPTIONS /api/v1/users/register 200 1.13ms user=anonymous
+2026-07-02 15:52:35 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 15:52:35] "OPTIONS /api/v1/users/register HTTP/1.1" 200 -
+2026-07-02 15:52:43 - erp.request - INFO - POST /api/v1/users/register 201 8170.73ms user=anonymous
+2026-07-02 15:52:43 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 15:52:43] "[35m[1mPOST /api/v1/users/register HTTP/1.1[0m" 201 -
+2026-07-02 15:53:27 - erp.request - INFO - OPTIONS /api/v1/users/login 200 0.65ms user=anonymous
+2026-07-02 15:53:27 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 15:53:27] "OPTIONS /api/v1/users/login HTTP/1.1" 200 -
+2026-07-02 15:53:28 - erp.request - INFO - POST /api/v1/users/login 200 1345.34ms user=anonymous
+2026-07-02 15:53:28 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 15:53:28] "POST /api/v1/users/login HTTP/1.1" 200 -
+2026-07-02 15:54:03 - erp.request - INFO - GET /api/v1/clientes/ 200 1566.59ms user=anonymous
+2026-07-02 15:54:03 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 15:54:03] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-02 15:54:03 - erp.request - INFO - GET /api/v1/clientes/ 200 1703.1ms user=anonymous
+2026-07-02 15:54:03 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 15:54:03] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-02 16:01:59 - erp.request - INFO - OPTIONS /api/v1/users/login 200 0.33ms user=anonymous
+2026-07-02 16:01:59 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:01:59] "OPTIONS /api/v1/users/login HTTP/1.1" 200 -
+2026-07-02 16:02:01 - erp.request - INFO - POST /api/v1/users/login 200 1400.31ms user=anonymous
+2026-07-02 16:02:01 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:02:01] "POST /api/v1/users/login HTTP/1.1" 200 -
+2026-07-02 16:02:02 - erp.request - INFO - GET /api/v1/clientes/ 200 1311.81ms user=anonymous
+2026-07-02 16:02:02 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:02:02] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-02 16:02:03 - erp.request - INFO - GET /api/v1/clientes/ 200 960.17ms user=anonymous
+2026-07-02 16:02:03 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:02:03] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-02 16:09:17 - erp.request - INFO - OPTIONS /api/v1/users/register 200 0.38ms user=anonymous
+2026-07-02 16:09:17 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:09:17] "OPTIONS /api/v1/users/register HTTP/1.1" 200 -
+2026-07-02 16:09:20 - erp.request - INFO - POST /api/v1/users/register 201 3270.09ms user=anonymous
+2026-07-02 16:09:20 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:09:20] "[35m[1mPOST /api/v1/users/register HTTP/1.1[0m" 201 -
+2026-07-02 16:10:07 - erp.request - INFO - OPTIONS /api/v1/users/register 200 0.4ms user=anonymous
+2026-07-02 16:10:07 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:10:07] "OPTIONS /api/v1/users/register HTTP/1.1" 200 -
+2026-07-02 16:10:10 - erp.request - INFO - POST /api/v1/users/register 201 3361.71ms user=anonymous
+2026-07-02 16:10:10 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:10:10] "[35m[1mPOST /api/v1/users/register HTTP/1.1[0m" 201 -
+2026-07-02 16:16:22 - erp.request - INFO - OPTIONS /api/v1/users/register 200 0.37ms user=anonymous
+2026-07-02 16:16:22 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:16:22] "OPTIONS /api/v1/users/register HTTP/1.1" 200 -
+2026-07-02 16:16:26 - erp.request - INFO - POST /api/v1/users/register 201 4373.7ms user=anonymous
+2026-07-02 16:16:26 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:16:26] "[35m[1mPOST /api/v1/users/register HTTP/1.1[0m" 201 -
+2026-07-02 16:16:49 - erp.request - INFO - OPTIONS /api/v1/users/login 200 0.32ms user=anonymous
+2026-07-02 16:16:49 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:16:49] "OPTIONS /api/v1/users/login HTTP/1.1" 200 -
+2026-07-02 16:16:51 - erp.request - INFO - POST /api/v1/users/login 200 1632.66ms user=anonymous
+2026-07-02 16:16:51 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:16:51] "POST /api/v1/users/login HTTP/1.1" 200 -
+2026-07-02 16:16:59 - erp.request - INFO - GET /api/v1/clientes/ 200 1191.86ms user=anonymous
+2026-07-02 16:16:59 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:16:59] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-02 16:17:00 - erp.request - INFO - GET /api/v1/clientes/ 200 1245.77ms user=anonymous
+2026-07-02 16:17:00 - werkzeug - INFO - 127.0.0.1 - - [02/Jul/2026 16:17:00] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-03 09:43:46 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-03 09:43:46 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-03 14:21:27 - erp.request - INFO - GET /api/v1/clientes/ 200 4751.78ms user=anonymous
+2026-07-03 14:21:27 - werkzeug - INFO - 127.0.0.1 - - [03/Jul/2026 14:21:27] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-03 14:21:28 - erp.request - INFO - GET /api/v1/clientes/ 200 807.02ms user=anonymous
+2026-07-03 14:21:28 - werkzeug - INFO - 127.0.0.1 - - [03/Jul/2026 14:21:28] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-03 14:22:09 - erp.request - INFO - GET /api/v1/clientes/ 200 878.16ms user=anonymous
+2026-07-03 14:22:09 - werkzeug - INFO - 127.0.0.1 - - [03/Jul/2026 14:22:09] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-03 14:22:10 - erp.request - INFO - GET /api/v1/clientes/ 200 1916.99ms user=anonymous
+2026-07-03 14:22:10 - werkzeug - INFO - 127.0.0.1 - - [03/Jul/2026 14:22:10] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-03 14:31:35 - erp.request - INFO - GET /api/v1/clientes/ 200 860.76ms user=anonymous
+2026-07-03 14:31:35 - werkzeug - INFO - 127.0.0.1 - - [03/Jul/2026 14:31:35] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-06 09:00:00 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-06 09:00:00 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 15:37:37 - create_tables - INFO - Creating database tables...
+2026-07-06 15:37:40 - create_tables - INFO - Tables created successfully!
+2026-07-07 09:32:28 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 09:32:28 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 09:40:38 - erp.request - INFO - GET / 404 0.28ms user=anonymous
+2026-07-07 09:40:38 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 09:40:38] "[33mGET / HTTP/1.1[0m" 404 -
+2026-07-07 09:40:50 - erp.request - INFO - GET /api/v1/sync 404 0.28ms user=anonymous
+2026-07-07 09:40:50 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 09:40:50] "[33mGET /api/v1/sync HTTP/1.1[0m" 404 -
+2026-07-07 09:41:09 - erp.request - INFO - GET /api/v1/trello/sync 405 0.24ms user=anonymous
+2026-07-07 09:41:09 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 09:41:09] "[31m[1mGET /api/v1/trello/sync HTTP/1.1[0m" 405 -
+2026-07-07 09:53:36 - trello_service - INFO - Starting Trello sync...
+2026-07-07 09:53:36 - trello_service - WARNING - Trello API key, token or board ID not configured
+2026-07-07 09:53:36 - trello_service - ERROR - Could not get Trello board
+2026-07-07 09:53:36 - erp.request - INFO - POST /api/v1/trello/sync 500 0.68ms user=anonymous
+2026-07-07 09:53:36 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 09:53:36] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-07 10:51:01 - trello_service - INFO - Starting Trello sync...
+2026-07-07 10:51:01 - trello_service - WARNING - Trello API key, token or board ID not configured
+2026-07-07 10:51:01 - trello_service - ERROR - Could not get Trello board
+2026-07-07 10:51:01 - erp.request - INFO - POST /api/v1/trello/sync 500 0.58ms user=anonymous
+2026-07-07 10:51:01 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 10:51:01] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-07 10:51:37 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 10:51:37 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 10:55:31 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 10:55:31 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 10:55:36 - erp.request - ERROR - Unhandled exception: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/json/provider.py", line 187, in loads
+    return json.loads(s, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/modules/trello/routes.py", line 22, in sync_trello
+    data = request.get_json()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/wrappers.py", line 214, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-07-07 10:55:36 - erp.request - INFO - POST /api/v1/trello/sync 500 9.33ms user=anonymous
+2026-07-07 10:55:36 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 10:55:36] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-07 10:56:11 - erp.request - ERROR - Unhandled exception: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/json/provider.py", line 187, in loads
+    return json.loads(s, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/modules/trello/routes.py", line 22, in sync_trello
+    def sync_trello():
+               ^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/wrappers.py", line 214, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-07-07 10:56:11 - erp.request - INFO - POST /api/v1/trello/sync 500 5.71ms user=anonymous
+2026-07-07 10:56:11 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 10:56:11] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-07 10:56:29 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 10:56:29 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 11:50:59 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 11:50:59 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 13:44:34 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 13:44:34 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 13:53:05 - erp.request - ERROR - Unhandled exception: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/json/provider.py", line 187, in loads
+    return json.loads(s, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/modules/trello/routes.py", line 27, in sync_trello
+    data = json.loads(request.get_json())
+                      ^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/wrappers.py", line 214, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-07-07 13:53:05 - erp.request - INFO - POST /api/v1/trello/sync 500 8174.37ms user=anonymous
+2026-07-07 13:53:05 - werkzeug - INFO - 127.0.0.1 - - [07/Jul/2026 13:53:05] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-07 13:55:51 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 13:55:51 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 14:09:49 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 14:09:49 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 15:50:37 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 15:50:37 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 16:33:54 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 16:33:54 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-08 09:08:34 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-08 09:08:34 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-08 09:58:04 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-08 09:58:04 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-08 10:32:12 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-08 10:32:12 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-08 11:08:39 - erp.request - INFO - GET /api/v1/clientes/ 200 3792.39ms user=anonymous
+2026-07-08 11:08:39 - werkzeug - INFO - 127.0.0.1 - - [08/Jul/2026 11:08:39] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-08 11:08:40 - erp.request - INFO - GET /api/v1/clientes/ 200 698.66ms user=anonymous
+2026-07-08 11:08:40 - werkzeug - INFO - 127.0.0.1 - - [08/Jul/2026 11:08:40] "GET /api/v1/clientes/ HTTP/1.1" 200 -
+2026-07-08 13:56:42 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-08 13:56:42 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 08:24:59 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 08:24:59 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 08:54:57 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 08:54:57 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 09:02:26 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 09:02:26 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 09:56:32 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 09:56:32 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 15:18:56 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 15:18:56 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 17:37:11 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 17:37:11 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 17:38:26 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 17:38:26 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 17:43:48 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 17:43:48 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 18:06:02 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 18:06:02 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 18:07:05 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 18:07:05 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 18:07:11 - trello_repository - ERROR - Error getting card by ID: 'NoneType' object has no attribute 'group'
+2026-07-09 18:08:21 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-09 18:08:21 - erp.request - INFO - POST /api/v1/trello/sync 500 70603.58ms user=anonymous
+2026-07-09 18:08:21 - werkzeug - INFO - 127.0.0.1 - - [09/Jul/2026 18:08:21] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-09 18:10:36 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 18:10:36 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 18:10:49 - trello_repository - ERROR - Error getting card by ID: 'NoneType' object has no attribute 'group'
+2026-07-09 18:10:57 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 18:10:57 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 18:19:21 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 18:19:21 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 18:19:53 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 18:19:53 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-09 18:21:19 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-09 18:21:19 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-10 10:22:18 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-10 10:22:18 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-10 11:11:54 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-10 11:11:54 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-10 11:14:02 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-10 11:14:02 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-10 11:14:49 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-10 11:14:49 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-10 11:18:21 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-10 11:18:21 - erp.request - INFO - POST /api/v1/trello/sync 500 14720.49ms user=anonymous
+2026-07-10 11:18:21 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 11:18:21] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-10 11:27:19 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-10 11:27:19 - erp.request - INFO - POST /api/v1/trello/sync 500 52046.68ms user=anonymous
+2026-07-10 11:27:19 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 11:27:19] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-10 11:27:23 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-10 11:27:23 - erp.request - INFO - POST /api/v1/trello/sync 500 4231.05ms user=anonymous
+2026-07-10 11:27:23 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 11:27:23] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-10 11:42:37 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-10 11:42:37 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-10 11:45:37 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-10 11:45:37 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-10 11:52:24 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-10 11:52:24 - erp.request - INFO - POST /api/v1/trello/sync 500 70009.47ms user=anonymous
+2026-07-10 11:52:24 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 11:52:24] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-10 11:58:20 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-10 11:58:20 - erp.request - INFO - POST /api/v1/trello/sync 500 4297.43ms user=anonymous
+2026-07-10 11:58:20 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 11:58:20] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-10 14:47:47 - erp.request - INFO - GET / 404 0.38ms user=anonymous
+2026-07-10 14:47:47 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 14:47:47] "[33mGET / HTTP/1.1[0m" 404 -
+2026-07-10 14:48:02 - erp.request - INFO - GET /api/v1/trello/sync 405 0.8ms user=anonymous
+2026-07-10 14:48:02 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 14:48:02] "[31m[1mGET /api/v1/trello/sync HTTP/1.1[0m" 405 -
+2026-07-10 14:54:49 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-10 14:54:49 - erp.request - INFO - POST /api/v1/trello/sync 500 66870.62ms user=anonymous
+2026-07-10 14:54:49 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 14:54:49] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-10 15:08:17 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-10 15:08:17 - erp.request - INFO - POST /api/v1/trello/sync 500 708778.98ms user=anonymous
+2026-07-10 15:08:17 - werkzeug - INFO - 127.0.0.1 - - [10/Jul/2026 15:08:17] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-13 09:27:50 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-13 09:27:50 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-13 10:00:00 - trello_repository - ERROR - Error getting card by ID: 'NoneType' object has no attribute 'group'
+2026-07-13 10:00:00 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-13 10:00:00 - erp.request - INFO - POST /api/v1/trello/sync 500 714.84ms user=anonymous
+2026-07-13 10:00:00 - werkzeug - INFO - 127.0.0.1 - - [13/Jul/2026 10:00:00] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-13 10:10:26 - trello_repository - ERROR - Error getting card by ID: 'NoneType' object has no attribute 'group'
+2026-07-13 10:10:26 - trello_routes - ERROR - Error syncing Trello: sync_trello_data() takes 0 positional arguments but 1 was given
+2026-07-13 10:10:26 - erp.request - INFO - POST /api/v1/trello/sync 500 336.35ms user=anonymous
+2026-07-13 10:10:26 - werkzeug - INFO - 127.0.0.1 - - [13/Jul/2026 10:10:26] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-13 11:42:07 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-13 11:42:07 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-13 13:28:09 - erp.request - ERROR - Unhandled exception: HTTPSConnectionPool(host='api.trello.com', port=443): Max retries exceeded with url: /1/cards/MMeYDVxB?key=ed74aa5659e57a7545a21b2e6c45ec86&token=ATTA2a51f2000548b6e3fab3374b6a9932947e8b7679c6610e09f51dcc9f4f0f2e8b1271FE8B (Caused by NameResolutionError("HTTPSConnection(host='api.trello.com', port=443): Failed to resolve 'api.trello.com' ([Errno -2] Name or service not known)"))
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='api.trello.com', port=443): Failed to resolve 'api.trello.com' ([Errno -2] Name or service not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/urllib3/util/retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.trello.com', port=443): Max retries exceeded with url: /1/cards/MMeYDVxB?key=ed74aa5659e57a7545a21b2e6c45ec86&token=ATTA2a51f2000548b6e3fab3374b6a9932947e8b7679c6610e09f51dcc9f4f0f2e8b1271FE8B (Caused by NameResolutionError("HTTPSConnection(host='api.trello.com', port=443): Failed to resolve 'api.trello.com' ([Errno -2] Name or service not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/modules/trello/routes.py", line 39, in sync_trello
+    card_data = trello_service.get_card_by_id(json_data.get('cardId'))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/modules/trello/service.py", line 231, in get_card_by_id
+    return trello_repo.get_card_by_id(card_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/modules/trello/repository.py", line 223, in get_card_by_id
+    def get_card_by_id(card_id: str) -> dict:
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/ven/lib/python3.12/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.trello.com', port=443): Max retries exceeded with url: /1/cards/MMeYDVxB?key=ed74aa5659e57a7545a21b2e6c45ec86&token=ATTA2a51f2000548b6e3fab3374b6a9932947e8b7679c6610e09f51dcc9f4f0f2e8b1271FE8B (Caused by NameResolutionError("HTTPSConnection(host='api.trello.com', port=443): Failed to resolve 'api.trello.com' ([Errno -2] Name or service not known)"))
+2026-07-13 13:28:09 - erp.request - INFO - POST /api/v1/trello/sync 500 16510.48ms user=anonymous
+2026-07-13 13:28:09 - werkzeug - INFO - 127.0.0.1 - - [13/Jul/2026 13:28:09] "[35m[1mPOST /api/v1/trello/sync HTTP/1.1[0m" 500 -
+2026-07-13 13:28:19 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-13 13:28:19 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-13 14:55:34 - trello_repository - ERROR - Error saving dashboard data: 'module' object is not callable
+2026-07-13 14:55:34 - erp.request - INFO - POST /api/v1/trello/sync 200 336569.82ms user=anonymous
+2026-07-13 14:55:34 - werkzeug - INFO - 127.0.0.1 - - [13/Jul/2026 14:55:34] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-13 14:58:00 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-13 14:58:00 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-13 15:14:42 - trello_repository - ERROR - Error saving dashboard data: subject table for an INSERT, UPDATE or DELETE expected, got <module 'core.models.dashboard_data' from '/home/ti-shalon/Documentos/ERP-Shalon-backend/backend/core/models/dashboard_data.py'>.
+2026-07-13 15:14:42 - erp.request - INFO - POST /api/v1/trello/sync 200 946056.33ms user=anonymous
+2026-07-13 15:14:42 - werkzeug - INFO - 127.0.0.1 - - [13/Jul/2026 15:14:42] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-13 15:25:32 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-13 15:25:32 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-13 16:08:44 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-13 16:08:44 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-14 13:56:04 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-14 13:56:04 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-14 14:01:26 - trello_repository - ERROR - Error saving dashboard data: (psycopg2.errors.InvalidDatetimeFormat) invalid input syntax for type date: " --/--/----"
+LINE 1: ...LUES (NULL, NULL, NULL, ' FORA DO ESTADO', ' PB', ' --/--/--...
+                                                             ^
+
+[SQL: INSERT INTO dashboard_data (id, valor_liquido, valor_bruto, ambito, uf, data_recebimento, faturado, status, contrato_analit, competencia, cct) VALUES (%(id)s, %(valor_liquido)s, %(valor_bruto)s, %(ambito)s, %(uf)s, %(data_recebimento)s, %(faturado)s, %(status)s, %(contrato_analit)s, %(competencia)s, %(cct)s) ON CONFLICT (id) DO UPDATE SET ambito = %(param_1)s, faturado = %(param_2)s, status = %(param_3)s, contrato_analit = %(param_4)s, competencia = %(param_5)s, cct = %(param_6)s, "VALOR Líquido" = %(param_7)s, "VALOR Bruto" = %(param_8)s, "Âmbito" = %(param_9)s, "UF" = %(param_10)s, "Data Recebimento" = %(param_11)s, list_name = %(param_12)s]
+[parameters: {'id': None, 'valor_liquido': None, 'valor_bruto': None, 'ambito': ' FORA DO ESTADO', 'uf': ' PB', 'data_recebimento': ' --/--/----', 'faturado': 'SIM', 'status': 'SIM', 'contrato_analit': 'IPSEM/PB 006/2025 - AUX. SERV DIV./PORTEIRO', 'competencia': '05', 'cct': '----', 'param_1': 'FORA DO ESTADO', 'param_2': 'SIM', 'param_3': 'SIM', 'param_4': 'IPSEM/PB 006/2025 - AUX. SERV DIV./PORTEIRO', 'param_5': '05', 'param_6': '----', 'param_7': ' 13.215,42', 'param_8': ' 16.686,13', 'param_9': ' FORA DO ESTADO', 'param_10': ' PB', 'param_11': ' --/--/----', 'param_12': 'Faturado'}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2026-07-14 14:01:26 - erp.request - INFO - POST /api/v1/trello/sync 200 14537.63ms user=anonymous
+2026-07-14 14:01:26 - werkzeug - INFO - 127.0.0.1 - - [14/Jul/2026 14:01:26] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-14 14:57:23 - trello_repository - ERROR - Error saving dashboard data: (psycopg2.errors.InvalidDatetimeFormat) invalid input syntax for type date: " --/--/----"
+LINE 1: ...LUES (NULL, NULL, NULL, ' FORA DO ESTADO', ' PB', ' --/--/--...
+                                                             ^
+
+[SQL: INSERT INTO dashboard_data (id, valor_liquido, valor_bruto, ambito, uf, data_recebimento, faturado, status, contrato_analit, competencia, cct) VALUES (%(id)s, %(valor_liquido)s, %(valor_bruto)s, %(ambito)s, %(uf)s, %(data_recebimento)s, %(faturado)s, %(status)s, %(contrato_analit)s, %(competencia)s, %(cct)s) ON CONFLICT (id) DO UPDATE SET ambito = %(param_1)s, faturado = %(param_2)s, status = %(param_3)s, contrato_analit = %(param_4)s, competencia = %(param_5)s, cct = %(param_6)s, "VALOR Líquido" = %(param_7)s, "VALOR Bruto" = %(param_8)s, "Âmbito" = %(param_9)s, "UF" = %(param_10)s, "Data Recebimento" = %(param_11)s, list_name = %(param_12)s]
+[parameters: {'id': None, 'valor_liquido': None, 'valor_bruto': None, 'ambito': ' FORA DO ESTADO', 'uf': ' PB', 'data_recebimento': ' --/--/----', 'faturado': 'SIM', 'status': 'SIM', 'contrato_analit': 'IPSEM/PB 006/2025 - AUX. SERV DIV./PORTEIRO', 'competencia': '05', 'cct': '----', 'param_1': 'FORA DO ESTADO', 'param_2': 'SIM', 'param_3': 'SIM', 'param_4': 'IPSEM/PB 006/2025 - AUX. SERV DIV./PORTEIRO', 'param_5': '05', 'param_6': '----', 'param_7': ' 13.215,42', 'param_8': ' 16.686,13', 'param_9': ' FORA DO ESTADO', 'param_10': ' PB', 'param_11': ' --/--/----', 'param_12': 'Faturado'}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2026-07-14 14:57:31 - erp.request - INFO - POST /api/v1/trello/sync 200 1096439.59ms user=anonymous
+2026-07-14 14:57:31 - werkzeug - INFO - 127.0.0.1 - - [14/Jul/2026 14:57:31] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-14 16:11:02 - trello_repository - ERROR - Error getting card by ID: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-07-14 16:11:02 - trello_repository - ERROR - Error saving dashboard data: set parameter dictionary must not be empty
+2026-07-14 16:11:02 - erp.request - INFO - POST /api/v1/trello/sync 200 77557.72ms user=anonymous
+2026-07-14 16:11:02 - werkzeug - INFO - 127.0.0.1 - - [14/Jul/2026 16:11:02] "POST /api/v1/trello/sync HTTP/1.1" 200 -
