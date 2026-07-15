@@ -2,11 +2,6 @@ from core.models.trello import TrelloBoard, TrelloList, TrelloCard
 from core.db import SessionLocal
 from core.logger import LoggerInfos
 from datetime import datetime
-import os
-import requests
-import re
-from core.models.dashboard_data import DashboardData
-from sqlalchemy.dialects.postgresql import insert
 
 logger = LoggerInfos("trello_repository")
 
@@ -218,94 +213,3 @@ def get_all_cards():
         return []
     finally:
         database.close()
-
-
-def get_card_by_id(card_id: str) -> dict:
-# data_test = [{f'{x.split(':')[0]}': f'{x.split(':')[1]}'} for x in data_description.replace('\n', '- ').split('- ')]
-    requisicao = requests.get(f'{os.getenv("TRELLO_BASE_URL")}/cards/{card_id}?key={os.getenv("TRELLO_API_KEY")}&token={os.getenv("TRELLO_TOKEN")}')
-    try:
-
-        if requisicao.status_code == 200:
-            data = requisicao.json()
-            lista_id = data.get('idList')
-            description = data.get('desc')
-            name = data.get('name')
-            ambito = name.split('-')[0].strip()
-            match = re.search(r'-(.*?)Competência', name, re.DOTALL)   
-            contrato_analit = match.group(1).strip()
-            comp_match = re.search(r':\s([0-9]{2})/', name, re.DOTALL)
-            competencia = comp_match.group(1).strip()
-            match_cct = re.search(r'CCT:\s*(.+)', name, re.DOTALL)
-            cct = match_cct.group(1).strip()
-            list_name = get_list_name_by_id(lista_id)
-            dataset = {}
-            if description is not None:
-                description_dict = {f'{x.split(":")[0]}': f'{x.split(":")[1]}' for x in description.replace('\n', '- ').split('- ') if ':' in x}
-                dataset.update(description_dict)
-                dataset['list_name'] = list_name
-                dataset['faturado'] = 'SIM' if list_name in ['Faturado', 'Enviado', 'Recebido'] else 'NÃO'
-                dataset['status'] = 'SIM' if list_name in ['Faturado', 'Enviado', 'Recebido'] else 'NÃO'
-                dataset['ambito'] = ambito
-                dataset['contrato_analit'] = contrato_analit
-                dataset['competencia'] = competencia
-                dataset['cct'] = cct
-                return dataset
-            else:   
-                return  {}
-        else:
-            logger.error(f"Error getting card by ID: {requisicao.status_code} - {requisicao.text}")
-            return {}
-    except Exception as e:
-        logger.error(f"Error getting card by ID: {e}")
-        return {}
-
-
-
-def get_list_name_by_id(list_id: str)-> str | None:
-    requisicao = requests.get(f'{os.getenv("TRELLO_BASE_URL")}/lists/{list_id}?key={os.getenv("TRELLO_API_KEY")}&token={os.getenv("TRELLO_TOKEN")}')
-    try:
-        if requisicao.status_code == 200:
-            data = requisicao.json()
-            print(data)
-            return data.get('name')
-        else:
-            logger.error(f"Error getting list name by ID: {requisicao.status_code} - {requisicao.text}")
-            return None
-    except Exception as e:
-        logger.error(f"Error parsing list name by ID: {e}")
-        return None
-
-"""
-in postgres if I have a column DATE and I send a value --/--/----, will return a error obvious, but how I could save this value without change the type of column?
-"""
-
-def save_dashboard_data(dashboard_data: dict)-> dict:
-    database = SessionLocal()
-    try:
-        stmt = insert(DashboardData).values(
-            id=dashboard_data.get('id'),
-            valor_liquido=dashboard_data.get('Valor Líquido'),
-            valor_bruto=dashboard_data.get('Valor Bruto'),
-            ambito=dashboard_data.get('Âmbito'),
-            uf=dashboard_data.get('UF'),
-            data_recebimento= '' if dashboard_data.get('Data Recebimento') == '--/--/----' else dashboard_data.get('Data Recebimento'),
-            faturado=dashboard_data.get('faturado'),
-            status=dashboard_data.get('status'),
-            contrato_analit=dashboard_data.get('contrato_analit'),
-            competencia=dashboard_data.get('competencia'),
-            cct=dashboard_data.get('cct')
-        )
-        stmt = stmt.on_conflict_do_update(
-            index_elements=['id'],  # Replace 'id' with your unique constraint column(s)
-            set_=dashboard_data
-        )
-        database.execute(stmt)
-        database.commit()
-        return {"message": "Data inserted successfully"}
-    except Exception as e:
-        logger.error(f"Error saving dashboard data: {e}")
-        database.rollback()
-        return {"error": str(e)}
-    finally:
-        database.close()
-

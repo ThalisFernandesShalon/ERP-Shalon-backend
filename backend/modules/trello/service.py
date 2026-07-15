@@ -6,8 +6,6 @@ from core.config import Config
 from core.logger import LoggerInfos
 from modules.trello import repository as trello_repo
 
-
-
 logger = LoggerInfos("trello_service")
 
 TRELLO_API_BASE = "https://api.trello.com/1"
@@ -225,16 +223,3 @@ def update_excel_file():
 
 def get_all_cards():
     return trello_repo.get_all_cards()
-
-
-def get_card_by_id(card_id: str) -> dict:
-    return trello_repo.get_card_by_id(card_id)
-
-
-def insert_data_base(dashboard_data: dict) -> dict:
-    try:
-        trello_repo.save_dashboard_data(dashboard_data)
-        return {"message": "Data inserted successfully"}
-    except Exception as e:
-        logger.error(f"Error inserting data into database: {e}")
-        return {"error": str(e)}

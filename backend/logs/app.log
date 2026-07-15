@@ -925,3 +925,108 @@ LINE 1: ...LUES (NULL, NULL, NULL, ' FORA DO ESTADO', ' PB', ' --/--/--...
 2026-07-14 16:11:02 - trello_repository - ERROR - Error saving dashboard data: set parameter dictionary must not be empty
 2026-07-14 16:11:02 - erp.request - INFO - POST /api/v1/trello/sync 200 77557.72ms user=anonymous
 2026-07-14 16:11:02 - werkzeug - INFO - 127.0.0.1 - - [14/Jul/2026 16:11:02] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 08:46:32 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 08:46:32 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 08:48:21 - trello_repository - ERROR - Error saving dashboard data: (psycopg2.errors.InvalidDatetimeFormat) invalid input syntax for type date: " --/--/----"
+LINE 1: ...LUES (NULL, NULL, NULL, ' FORA DO ESTADO', ' PB', ' --/--/--...
+                                                             ^
+
+[SQL: INSERT INTO dashboard_data (id, valor_liquido, valor_bruto, ambito, uf, data_recebimento, faturado, status, contrato_analit, competencia, cct) VALUES (%(id)s, %(valor_liquido)s, %(valor_bruto)s, %(ambito)s, %(uf)s, %(data_recebimento)s, %(faturado)s, %(status)s, %(contrato_analit)s, %(competencia)s, %(cct)s) ON CONFLICT (id) DO UPDATE SET ambito = %(param_1)s, faturado = %(param_2)s, status = %(param_3)s, contrato_analit = %(param_4)s, competencia = %(param_5)s, cct = %(param_6)s, "VALOR Líquido" = %(param_7)s, "VALOR Bruto" = %(param_8)s, "Âmbito" = %(param_9)s, "UF" = %(param_10)s, "Data Recebimento" = %(param_11)s, list_name = %(param_12)s]
+[parameters: {'id': None, 'valor_liquido': None, 'valor_bruto': None, 'ambito': ' FORA DO ESTADO', 'uf': ' PB', 'data_recebimento': ' --/--/----', 'faturado': 'SIM', 'status': 'SIM', 'contrato_analit': 'GUARABIRA/PB SAUDE/AT05 - 745/2025 E  842/2025', 'competencia': '05', 'cct': '----', 'param_1': 'FORA DO ESTADO', 'param_2': 'SIM', 'param_3': 'SIM', 'param_4': 'GUARABIRA/PB SAUDE/AT05 - 745/2025 E  842/2025', 'param_5': '05', 'param_6': '----', 'param_7': ' 26.862,22', 'param_8': ' 33.916,94', 'param_9': ' FORA DO ESTADO', 'param_10': ' PB', 'param_11': ' --/--/----', 'param_12': 'Faturado'}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2026-07-15 08:48:21 - erp.request - INFO - POST /api/v1/trello/sync 200 31659.4ms user=anonymous
+2026-07-15 08:48:21 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 08:48:21] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 09:00:29 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 09:00:29 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 09:04:34 - trello_repository - ERROR - Error saving dashboard data: (psycopg2.errors.UndefinedColumn) column "VALOR Líquido" of relation "dashboard_data" does not exist
+LINE 1: ...- MANUT. PRED', competencia = '05', cct = '----', "VALOR Líq...
+                                                             ^
+
+[SQL: INSERT INTO dashboard_data (id, valor_liquido, valor_bruto, ambito, uf, data_recebimento, faturado, status, contrato_analit, competencia, cct) VALUES (%(id)s, %(valor_liquido)s, %(valor_bruto)s, %(ambito)s, %(uf)s, %(data_recebimento)s, %(faturado)s, %(status)s, %(contrato_analit)s, %(competencia)s, %(cct)s) ON CONFLICT (id) DO UPDATE SET ambito = %(param_1)s, faturado = %(param_2)s, status = %(param_3)s, contrato_analit = %(param_4)s, competencia = %(param_5)s, cct = %(param_6)s, "VALOR Líquido" = %(param_7)s, "VALOR Bruto" = %(param_8)s, "Âmbito" = %(param_9)s, "UF" = %(param_10)s, "Data Recebimento" = %(param_11)s, list_name = %(param_12)s]
+[parameters: {'id': None, 'valor_liquido': None, 'valor_bruto': None, 'ambito': ' FORA DO ESTADO', 'uf': ' PB', 'data_recebimento': None, 'faturado': 'SIM', 'status': 'SIM', 'contrato_analit': 'SEAD/PB 202/2024 - MANUT. PRED', 'competencia': '05', 'cct': '----', 'param_1': 'FORA DO ESTADO', 'param_2': 'SIM', 'param_3': 'SIM', 'param_4': 'SEAD/PB 202/2024 - MANUT. PRED', 'param_5': '05', 'param_6': '----', 'param_7': ' 142.745,88', 'param_8': ' 180.234,68', 'param_9': ' FORA DO ESTADO', 'param_10': ' PB', 'param_11': ' --/--/----', 'param_12': 'Faturado'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-07-15 09:05:42 - erp.request - INFO - POST /api/v1/trello/sync 200 206595.54ms user=anonymous
+2026-07-15 09:05:42 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 09:05:42] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 09:09:14 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 09:09:14 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 09:13:08 - trello_repository - ERROR - Error saving dashboard data: (psycopg2.errors.StringDataRightTruncation) value too long for type character(2)
+
+[SQL: INSERT INTO dashboard_data (id, valor_liquido, valor_bruto, ambito, uf, data_recebimento, faturado, status, contrato_analit, competencia, cct) VALUES (%(id)s, %(valor_liquido)s, %(valor_bruto)s, %(ambito)s, %(uf)s, %(data_recebimento)s, %(faturado)s, %(status)s, %(contrato_analit)s, %(competencia)s, %(cct)s) ON CONFLICT (id) DO UPDATE SET valor_liquido = %(param_1)s, valor_bruto = %(param_2)s, ambito = %(param_3)s, uf = %(param_4)s, data_recebimento = %(param_5)s, faturado = %(param_6)s, status = %(param_7)s, contrato_analit = %(param_8)s, competencia = %(param_9)s, cct = %(param_10)s]
+[parameters: {'id': None, 'valor_liquido': None, 'valor_bruto': None, 'ambito': ' FORA DO ESTADO', 'uf': ' PB', 'data_recebimento': None, 'faturado': 'SIM', 'status': 'SIM', 'contrato_analit': 'SEAD/PB 202/2024 - MANUT. PRED', 'competencia': '05', 'cct': '----', 'param_1': None, 'param_2': None, 'param_3': ' FORA DO ESTADO', 'param_4': ' PB', 'param_5': None, 'param_6': 'SIM', 'param_7': 'SIM', 'param_8': 'SEAD/PB 202/2024 - MANUT. PRED', 'param_9': '05', 'param_10': '----'}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2026-07-15 09:13:08 - erp.request - INFO - POST /api/v1/trello/sync 200 203237.0ms user=anonymous
+2026-07-15 09:13:08 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 09:13:08] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 10:09:39 - trello_repository - ERROR - Error saving dashboard data: (psycopg2.errors.NotNullViolation) null value in column "id" of relation "dashboard_data" violates not-null constraint
+DETAIL:  Failing row contains (null, null, null,  FORA DO ESTADO,  CE, null, SIM, SIM, METROFOR/CE - 16/2025 - AUX. ADM + DIVERSOS, 05, ----, 2026-07-15 13:09:39.262194, 2026-07-15 13:09:39.262194).
+
+[SQL: INSERT INTO dashboard_data (id, valor_liquido, valor_bruto, ambito, uf, data_recebimento, faturado, status, contrato_analit, competencia, cct) VALUES (%(id)s, %(valor_liquido)s, %(valor_bruto)s, %(ambito)s, %(uf)s, %(data_recebimento)s, %(faturado)s, %(status)s, %(contrato_analit)s, %(competencia)s, %(cct)s) ON CONFLICT (id) DO UPDATE SET valor_liquido = %(param_1)s, valor_bruto = %(param_2)s, ambito = %(param_3)s, uf = %(param_4)s, data_recebimento = %(param_5)s, faturado = %(param_6)s, status = %(param_7)s, contrato_analit = %(param_8)s, competencia = %(param_9)s, cct = %(param_10)s]
+[parameters: {'id': None, 'valor_liquido': None, 'valor_bruto': None, 'ambito': ' FORA DO ESTADO', 'uf': ' CE', 'data_recebimento': None, 'faturado': 'SIM', 'status': 'SIM', 'contrato_analit': 'METROFOR/CE - 16/2025 - AUX. ADM + DIVERSOS', 'competencia': '05', 'cct': '----', 'param_1': None, 'param_2': None, 'param_3': ' FORA DO ESTADO', 'param_4': ' CE', 'param_5': None, 'param_6': 'SIM', 'param_7': 'SIM', 'param_8': 'METROFOR/CE - 16/2025 - AUX. ADM + DIVERSOS', 'param_9': '05', 'param_10': '----'}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-07-15 10:09:39 - erp.request - INFO - POST /api/v1/trello/sync 200 8628.82ms user=anonymous
+2026-07-15 10:09:39 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 10:09:39] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 10:16:16 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 10:16:16 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 10:16:45 - erp.request - INFO - POST /api/v1/trello/sync 200 19144.77ms user=anonymous
+2026-07-15 10:16:45 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 10:16:45] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 10:17:22 - erp.request - INFO - POST /api/v1/trello/sync 200 8126.57ms user=anonymous
+2026-07-15 10:17:22 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 10:17:22] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 10:21:43 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 10:21:43 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 10:21:51 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=270467.35 valor_bruto=341499.18 uf=SP
+2026-07-15 10:22:18 - trello_repository - ERROR - Error saving dashboard data: (psycopg2.errors.NotNullViolation) null value in column "id" of relation "dashboard_data" violates not-null constraint
+DETAIL:  Failing row contains (null, 270467.35, 341499.18,  FORA DO ESTADO, SP, null, SIM, SIM, SEDUC/SP - 010/2024 - LOTE 03, 05, ----, 2026-07-15 13:22:18.268617, 2026-07-15 13:22:18.268617).
+
+[SQL: INSERT INTO dashboard_data (id, valor_liquido, valor_bruto, ambito, uf, data_recebimento, faturado, status, contrato_analit, competencia, cct) VALUES (%(id)s, %(valor_liquido)s, %(valor_bruto)s, %(ambito)s, %(uf)s, %(data_recebimento)s, %(faturado)s, %(status)s, %(contrato_analit)s, %(competencia)s, %(cct)s) ON CONFLICT (id) DO UPDATE SET valor_liquido = %(param_1)s, valor_bruto = %(param_2)s, ambito = %(param_3)s, uf = %(param_4)s, data_recebimento = %(param_5)s, faturado = %(param_6)s, status = %(param_7)s, contrato_analit = %(param_8)s, competencia = %(param_9)s, cct = %(param_10)s]
+[parameters: {'id': None, 'valor_liquido': Decimal('270467.35'), 'valor_bruto': Decimal('341499.18'), 'ambito': ' FORA DO ESTADO', 'uf': 'SP', 'data_recebimento': None, 'faturado': 'SIM', 'status': 'SIM', 'contrato_analit': 'SEDUC/SP - 010/2024 - LOTE 03', 'competencia': '05', 'cct': '----', 'param_1': Decimal('270467.35'), 'param_2': Decimal('341499.18'), 'param_3': ' FORA DO ESTADO', 'param_4': 'SP', 'param_5': None, 'param_6': 'SIM', 'param_7': 'SIM', 'param_8': 'SEDUC/SP - 010/2024 - LOTE 03', 'param_9': '05', 'param_10': '----'}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-07-15 10:22:18 - erp.request - INFO - POST /api/v1/trello/sync 200 28473.26ms user=anonymous
+2026-07-15 10:22:18 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 10:22:18] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 10:24:26 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=158439.41 valor_bruto=202220.04 uf=CE
+2026-07-15 10:25:07 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 10:25:07 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 10:29:12 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=11478.92 valor_bruto=14493.58 uf=PB
+2026-07-15 10:45:14 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 10:45:14 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 10:47:11 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=11478.92 valor_bruto=14493.58 uf=PB
+2026-07-15 10:48:37 - erp.request - INFO - POST /api/v1/trello/sync 200 87836.9ms user=anonymous
+2026-07-15 10:48:37 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 10:48:37] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 10:56:33 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=53255.28 valor_bruto=67241.52 uf=PE
+2026-07-15 10:56:43 - erp.request - INFO - POST /api/v1/trello/sync 200 11452.67ms user=anonymous
+2026-07-15 10:56:43 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 10:56:43] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 11:09:09 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=15235.67 valor_bruto=19236.96 uf=PE
+2026-07-15 11:14:02 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=270972.48 valor_bruto=342136.98 uf=SP
+2026-07-15 11:14:09 - erp.request - INFO - POST /api/v1/trello/sync 200 8041.24ms user=anonymous
+2026-07-15 11:14:09 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 11:14:09] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 11:15:47 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=270972.48 valor_bruto=342136.98 uf=SP
+2026-07-15 11:15:51 - erp.request - INFO - POST /api/v1/trello/sync 200 4611.52ms user=anonymous
+2026-07-15 11:15:51 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 11:15:51] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 11:17:25 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=270972.48 valor_bruto=350136.98 uf=SP
+2026-07-15 11:17:29 - erp.request - INFO - POST /api/v1/trello/sync 200 5277.87ms user=anonymous
+2026-07-15 11:17:29 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 11:17:29] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 11:25:55 - erp.request - INFO - POST /api/v1/trello/sync 200 1006848.92ms user=anonymous
+2026-07-15 11:25:55 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 11:25:55] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 14:55:35 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=270972.48 valor_bruto=342136.98 uf=SP
+2026-07-15 14:55:40 - erp.request - INFO - POST /api/v1/trello/sync 200 6376.46ms user=anonymous
+2026-07-15 14:55:40 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 14:55:40] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 15:02:01 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=270972.48 valor_bruto=342136.98 uf=SP
+2026-07-15 15:02:04 - erp.request - INFO - POST /api/v1/trello/sync 200 25798.91ms user=anonymous
+2026-07-15 15:02:04 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 15:02:04] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 15:03:43 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=1143663.65 valor_bruto=1267919.81 uf=PE
+2026-07-15 15:03:45 - erp.request - INFO - POST /api/v1/trello/sync 200 3140.77ms user=anonymous
+2026-07-15 15:03:45 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 15:03:45] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 15:11:10 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=1143663.65 valor_bruto=1267919.81 uf=PE
+2026-07-15 15:11:10 - erp.request - INFO - POST /api/v1/trello/sync 200 1582.87ms user=anonymous
+2026-07-15 15:11:10 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 15:11:10] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 15:11:36 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=117026.27 valor_bruto=147760.45 uf=CE
+2026-07-15 15:11:37 - erp.request - INFO - POST /api/v1/trello/sync 200 1610.99ms user=anonymous
+2026-07-15 15:11:37 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 15:11:37] "POST /api/v1/trello/sync HTTP/1.1" 200 -
+2026-07-15 15:13:16 - trello_repository - INFO - Saving dashboard data id=None valor_liquido=117026.27 valor_bruto=147760.45 uf=CE
+2026-07-15 15:13:16 - erp.request - INFO - POST /api/v1/trello/sync 200 1427.52ms user=anonymous
+2026-07-15 15:13:16 - werkzeug - INFO - 127.0.0.1 - - [15/Jul/2026 15:13:16] "POST /api/v1/trello/sync HTTP/1.1" 200 -
